@@ -45,3 +45,13 @@ The delivery and depoyment worked with the pipeline -> YAML and DOCKER importanc
 
 ![alt text](image-1.png)
 
+## USing Copilot Agentic AI
+
+Downloaded the copilot into the git repo 
+
+Used the pipeline-review to then consider using the instructions in skill.md 
+
+Then it gave us results on the performance as shown below:
+
+![alt text](image-2.png)
+![alt text](image-3.png)
