@@ -17,7 +17,7 @@ app.get('/', (req, res) => {
 
 app.get('/about', (req, res) => {
   res.send(`
-    <h1>About</h1>
+    <h1>Page on website info</h1>
     <p>Docker and CI/CD demonstration.</p>
     <a href="/">Home</a>
   `);
