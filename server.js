@@ -38,4 +38,12 @@ if (require.main === module) {
   });
 }
 
+app.get('/status', (req, res) => {
+  res.send(`
+    <p>
+      OK for now
+    </p>
+  `);
+});
+
 module.exports = app;
